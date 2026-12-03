@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESTful API Integration</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; background: #f9fafb; color: #111827; }
+        h1 { color: #ea580c; }
+        form { display: flex; flex-direction: column; gap: 10px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 24px; }
+        input, select, button { padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; }
+        button { background: #ea580c; color: white; border: none; font-weight: bold; cursor: pointer; }
+        button:hover { background: #c2410c; }
+        .card { background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
+        .actions { display: flex; gap: 8px; }
+        .btn-delete { background: #dc2626; }
+        .btn-delete:hover { background: #b91c1c; }
+        .btn-toggle { background: #2563eb; }
+        .btn-toggle:hover { background: #1d4ed8; }
+        .badge { font-size: 12px; padding: 2px 8px; border-radius: 12px; background: #e5e7eb; }
+    </style>
+</head>
+<body>
+    <h1>Resource Manager (REST API)</h1>
+
+    <form id="resourceForm">
+        <input type="text" id="title" placeholder="Resource Title" required />
+        <input type="text" id="description" placeholder="Description" required />
+        <select id="status">
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+        </select>
+        <button type="submit">Add Resource (POST)</button>
+    </form>
+
+    <div id="resourceList"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

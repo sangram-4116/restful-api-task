@@ -1,0 +1,46 @@
+{
+	"info": {
+		"name": "RESTful API Task Collection",
+		"schema": "https://getpostman.com"
+	},
+	"item": [
+		{
+			"name": "Get All Resources",
+			"request": {
+				"method": "GET",
+				"url": { "raw": "http://localhost:3000/api/resources", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "resources"] }
+			}
+		},
+		{
+			"name": "Create Resource",
+			"request": {
+				"method": "POST",
+				"header": [{ "key": "Content-Type", "value": "application/json" }],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"title\": \"Test API\",\n  \"description\": \"Testing POST endpoint via Postman\",\n  \"status\": \"Pending\"\n}"
+				},
+				"url": { "raw": "http://localhost:3000/api/resources", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "resources"] }
+			}
+		},
+		{
+			"name": "Update Resource",
+			"request": {
+				"method": "PUT",
+				"header": [{ "key": "Content-Type", "value": "application/json" }],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"status\": \"Completed\"\n}"
+				},
+				"url": { "raw": "http://localhost:3000/api/resources/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "resources", "1"] }
+			}
+		},
+		{
+			"name": "Delete Resource",
+			"request": {
+				"method": "DELETE",
+				"url": { "raw": "http://localhost:3000/api/resources/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "resources", "1"] }
+			}
+		}
+	]
+}
